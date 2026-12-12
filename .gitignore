@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+.venv/
+datasets/
+runs/
+*.pt
+*.zip
+*.mp4
+.env
+kaggle.json
+.streamlit/secrets.toml
+.ipynb_checkpoints/

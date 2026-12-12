@@ -1,0 +1,11 @@
+ultralytics>=8.2,<9
+torch
+opencv-python-headless
+streamlit
+numpy
+pandas
+matplotlib
+pillow
+pyyaml
+kagglehub
+imageio-ffmpeg

@@ -1,0 +1,4 @@
+split,images,boxes
+train,465,1212
+val,133,366
+test,67,161
